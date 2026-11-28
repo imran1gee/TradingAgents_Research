@@ -7,6 +7,8 @@ and trading signal generation.
 
 Integration of the original TradingAgents framework with Google
 Gemini, Tauric financial data, Python and JupyterLab.
+I followed the work.
+Original framework: [TradingAgents – Tauric Research](https://github.com/TauricResearch/TradingAgents)
 
 ## Research Capabilities
 
