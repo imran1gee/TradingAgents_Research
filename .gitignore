@@ -1,0 +1,15 @@
+.venv/
+.env
+.env.*
+.DS_Store
+.ipynb_checkpoints/
+.jupyter/
+__pycache__/
+node_modules/
+credentials.json
+*.pem
+*.key
+Screenshot*.png
+01_Gemini_API_Test.ipynb
+01_Framework_Integration.ipynb
+results/
